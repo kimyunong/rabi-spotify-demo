@@ -1,0 +1,29 @@
+import { ApiResponse } from "./apiResponse";
+import { Artist } from "./artist";
+import { ExternalUrls, image, Restriction } from "./commonType";
+
+export interface GetNewReleasesResponse {
+  albums: ApiResponse<SimplifiedAlbum>;
+}
+
+export interface SimplifiedAlbum {
+  album_type: string;
+  total_tracks: number;
+  available_markets: string[];
+  external_urls: ExternalUrls;
+  href: string;
+  id: string;
+  images: image[];
+  name: string;
+  release_date: string;
+  release_date_precision: string;
+  restrictions?: Restriction;
+  type: string;
+  uri: string;
+  artists: Artist[];
+}
+
+export interface GenreItem {
+  name: string;
+  imageUrl: string;
+}
