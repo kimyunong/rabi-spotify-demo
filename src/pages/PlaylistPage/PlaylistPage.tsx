@@ -4,7 +4,16 @@ import LibraryHead from "../../layout/components/LibraryHead";
 
 const playlistPage = () => {
   return (
-    <Box>
+    <Box
+      sx={{
+        overflowY: "auto",
+        scrollbarWidth: "none",
+        msOverflowStyle: "none",
+        "&::-webkit-scrollbar": {
+          display: "none",
+        },
+      }}
+    >
       <LibraryHead />
       <Library />
     </Box>

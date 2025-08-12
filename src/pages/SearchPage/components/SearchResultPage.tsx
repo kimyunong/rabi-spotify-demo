@@ -50,7 +50,7 @@ const ListButton = styled(Button)({
   transition: "all 0.5s ease",
   color: "white",
   "&:hover": {
-    border: "2px solid rgba(105, 105, 105, 1)",
+    border: "2px solid rgba(138, 223, 69, 1)",
   },
 });
 
@@ -99,8 +99,6 @@ const SearchResultPage = ({ keyword, pages }: SearchResultPageProps) => {
     });
 
   const { data: user } = useGetCurrentUserProfile();
-
-  console.log("playlist", playlistsData);
 
   if (totalTrackCount === 0) {
     return (
@@ -302,12 +300,12 @@ const SearchResultPage = ({ keyword, pages }: SearchResultPageProps) => {
                           setAnchorEl(e.currentTarget);
                         }}
                       >
-                        <img
-                          src="/icons/plus.svg"
-                          alt="add"
-                          width={18}
-                          height={18}
-                        />
+                        <Typography
+                          color="rgba(138, 223, 69, 1)"
+                          fontWeight={600}
+                        >
+                          +
+                        </Typography>
                       </ListButton>
                     </Tooltip>
                     <Menu

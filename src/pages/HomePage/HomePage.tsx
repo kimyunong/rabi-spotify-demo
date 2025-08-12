@@ -12,8 +12,6 @@ const HomePage = () => {
 
   const pages = data?.pages ?? [];
 
-  console.log("data:", pages);
-
   return (
     <Box
       sx={{
